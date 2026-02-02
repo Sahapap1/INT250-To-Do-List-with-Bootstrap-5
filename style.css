@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+.video-background-container {
+    position: relative; 
+    height: 100vh;
+}
+
+
+#background-video {
+    position: fixed; 
+    right: 0;
+    bottom: 0;
+    min-width: 100%; 
+    min-height: 100%; 
+    z-index: -1; 
+    object-fit: cover;
+}
+
+.content {
+    position: relative;
+    z-index: 1; 
+    color: white;
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5); 
+}
+
+.header {
+    font-family: 'Bungee';
+    font-size: 5rem;
+}
+
+
+
+@media (max-width: 768px) {
+    #background-video {
+        display: none; 
+    }
+    .video-background-container {
+        background: url('./assets/bg_view.mp4') no-repeat center center/cover; 
+    }
+}
